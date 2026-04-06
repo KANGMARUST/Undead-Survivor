@@ -6,6 +6,8 @@ TagManager:
   tags:
   - Ground
   - Area
+  - Ememy
+  - Enemy
   layers:
   - Default
   - TransparentFX
